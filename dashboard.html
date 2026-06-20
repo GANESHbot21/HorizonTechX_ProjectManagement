@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | Horizon TechX</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="page-header">
+    <div>
+      <h1>Project Dashboard</h1>
+      <p>Welcome back, <span id="user-name"></span></p>
+    </div>
+    <button class="button-outline" data-action="logout">Logout</button>
+  </header>
+
+  <section class="dashboard-grid">
+    <div class="stat-card">
+      <h2>Total Projects</h2>
+      <p id="projects-count">0</p>
+    </div>
+    <div class="stat-card">
+      <h2>Completed Tasks</h2>
+      <p id="completed-count">0</p>
+    </div>
+    <div class="stat-card">
+      <h2>Pending Tasks</h2>
+      <p id="pending-count">0</p>
+    </div>
+    <div class="stat-card">
+      <h2>Active Users</h2>
+      <p id="users-count">0</p>
+    </div>
+  </section>
+
+  <section class="project-create">
+    <div class="project-create-card">
+      <h2>Create a New Project</h2>
+      <form id="project-form">
+        <label>Project Name</label>
+        <input type="text" id="project-name" required />
+        <label>Description</label>
+        <textarea id="project-description" rows="3" required></textarea>
+        <label>Deadline</label>
+        <input type="date" id="project-deadline" required />
+        <button type="submit">Add Project</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="project-list">
+    <h2>Your Projects</h2>
+    <div id="projects-container"></div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kanban Board | Horizon TechX</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="page-header">
+    <div>
+      <h1>Kanban Board</h1>
+      <p>Manage tasks across Todo, In Progress, and Done.</p>
+    </div>
+    <button class="button-outline" data-action="logout">Logout</button>
+  </header>
+
+  <section class="board-actions">
+    <div class="select-wrapper">
+      <label>Project</label>
+      <select id="project-select"></select>
+    </div>
+    <form id="task-form" class="task-form">
+      <input type="text" id="task-name" placeholder="Task name" required />
+      <input type="text" id="task-assigned" placeholder="Assigned to" required />
+      <input type="date" id="task-deadline" required />
+      <button type="submit">Add Task</button>
+    </form>
+  </section>
+
+  <div class="board-main">
+    <div class="board-container">
+      <section class="board-column">
+        <h2>Todo</h2>
+        <div class="task-list" id="todo-list"></div>
+      </section>
+      <section class="board-column">
+        <h2>In Progress</h2>
+        <div class="task-list" id="inprogress-list"></div>
+      </section>
+      <section class="board-column">
+        <h2>Done</h2>
+        <div class="task-list" id="done-list"></div>
+      </section>
+    </div>
+
+    <aside class="comments-panel">
+      <h2>Task Comments</h2>
+      <div id="selected-task-name">Select a task to view comments</div>
+      <div id="task-comments"></div>
+      <form id="comment-form">
+        <textarea id="comment-message" rows="4" placeholder="Add a comment" required></textarea>
+        <button type="submit">Post Comment</button>
+      </form>
+    </aside>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
